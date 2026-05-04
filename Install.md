@@ -1,6 +1,6 @@
 # Install
 
-Musicott installers are unsigned (no Apple notarization, no Windows Authenticode). Each platform has a one-time security workaround.
+Musicott installers are unsigned (no Apple notarization, no Windows Authenticode). Each platform has a one-time security workaround. On first launch, a branded splash screen is shown for a few seconds while Musicott loads your library — this is normal startup behavior.
 
 ## Linux (AppImage)
 

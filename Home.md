@@ -1,7 +1,7 @@
 # Musicott
 
 Musicott is a cross-platform desktop music player built with JavaFX and Spring Boot.
-Manage your local music library, organize tracks into playlists, play music with waveform visualization, and import collections from iTunes — all in a native desktop app for Linux, Windows, and macOS.
+Manage your local music library, organize tracks into playlists, play music with waveform visualization, and import collections from iTunes — all in a native desktop app for Linux, Windows, and macOS. On launch, a branded splash screen with a progress indicator is shown while your library is loaded, so you get an immediate signal that the app is working.
 
 ## Get Musicott
 
