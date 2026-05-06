@@ -1,26 +1,41 @@
 # Search
 
-Type into the global **Search** field at the top of the window to filter both the All Tracks table and the Artists list in real time. No "Search" button — filtering happens as you type.
+Type into the global **Search** field at the top of the window to filter the All Tracks table and the Artists list in real time. There is no separate search button: filtering starts as soon as you type.
 
 ![Search filter](screenshots/search-filter.png)
 
-## What gets searched
+## Searching All Tracks
 
-The filter matches against:
+When the All Tracks view is active, Musicott filters the table by:
 
 - **Track title**
 - **Artist name**
+- **Involved artist name**
 - **Album name**
-- **Genre**
+- **Album artist name**
+- **Album label name**
+- **Comments**
 
-Matching is case-insensitive and substring-based. Typing "rock" matches "Rock and Roll", "Punk Rock", and "Rocky Mountain High".
+The match is case-insensitive and substring-based. Typing `rock` matches titles or metadata containing that text, such as `Rock and Roll` or `Rocky Mountain High`.
+
+## Searching Artists
+
+When you open the **Artists** view, Musicott searches the artists extracted from your library metadata and narrows the artist list as you type. That means the search can surface an artist either by the artist name itself or by metadata in that artist's catalog.
+
+An artist stays visible when any of its tracks match the query by:
+
+- **Track title**
+- **Artist name**
+- **Involved artist name**
+- **Album artist name**
+- **Comments**
+- **Album name**
+- **Label name**
+
+Selecting an artist still shows that artist's albums and tracks in the main panel.
 
 ## Clearing the search
 
-Empty the search field (delete all text, or click the × button if visible) to restore the full library view.
+Empty the search field by deleting all text, or click the × button if it is visible, to restore the full view.
 
-Switching to a different view (sidebar Playlists, Artists, etc.) automatically clears the active search filter.
-
-## Searching the Artists view
-
-When the Artists list is shown (sidebar **Artists** entry), the same global search filters the artists list to those whose tracks contain the search term in any of the searched fields. Selecting an artist shows their albums and tracks in the main panel.
+Switching to another sidebar view, such as Playlists or Artists, also clears the active search filter.
