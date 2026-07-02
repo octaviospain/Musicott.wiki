@@ -11,6 +11,7 @@ Download the installer for your platform from the [latest release](https://githu
 
 - **[Install](Install)** — Download and run Musicott on Linux, Windows, or macOS.
 - **[Import](Import)** — Add music to your library, including iTunes XML imports.
+- **[Browsing](Browsing)** — Navigate your library by all tracks, artists, albums, or genres.
 - **[Playback](Playback)** — Play, pause, queue tracks, and use the waveform.
 - **[Playlists](Playlists)** — Create playlists and folders, organize your collection.
 - **[Search](Search)** — Filter the library and artist view by typing.
