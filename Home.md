@@ -15,6 +15,7 @@ Download the installer for your platform from the [latest release](https://githu
 - **[Playback](Playback)** — Play, pause, queue tracks, and use the waveform.
 - **[Playlists](Playlists)** — Create playlists and folders, organize your collection.
 - **[Search](Search)** — Filter the library and artist view by typing.
+- **[Logs](Logs)** — View, filter, and export in-app log output; read the amber warning signal.
 
 ## Source code
 
