@@ -22,7 +22,7 @@ yay -S musicott
 paru -S musicott
 ```
 
-The AUR package builds Musicott from source. JDK 24+ is pulled in as a build dependency.
+The AUR package builds Musicott from source. JDK 25+ is pulled in as a build dependency.
 
 ## Windows
 
@@ -56,7 +56,9 @@ gradle run                  # launch
 gradle jpackage             # build a native installer for the current OS
 ```
 
-Requires JDK 24+ and Gradle 9.4+. The native installer lands under `build/jpackage/`.
+Requires JDK 25+ and Gradle 9.4+. The native installer lands under `build/jpackage/`. The
+launcher and packaged runtime enable compact object headers (`-XX:+UseCompactObjectHeaders`,
+a JDK 25 product feature) to reduce the app's memory footprint.
 
 ## Related pages
 

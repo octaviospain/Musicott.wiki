@@ -32,7 +32,16 @@ Click any playlist in the sidebar — its tracks appear in the main table. The c
 
 ## Delete a playlist
 
-Right-click a playlist → **Delete**. A confirmation dialog appears (deleting a playlist does NOT delete the underlying audio files; it only removes the playlist grouping).
+Right-click a playlist → **Delete**, or use **File → Delete playlist** (enabled only while a playlist is selected). A confirmation dialog appears (deleting a playlist does NOT delete the underlying audio files; it only removes the playlist grouping).
+
+## Export and import playlists
+
+Playlists can be exchanged as standard `.m3u` files:
+
+- **Export:** right-click a playlist → **Export playlist(s) as m3u file(s)**, or use **File → Export playlist(s) as m3u file(s)**.
+- **Import:** right-click in the **Playlists** section → **Import playlist from m3u file...**, or use **File → Import playlist from m3u file...**.
+
+All playlist operations are available both from the sidebar context menu and from the **File** menu in the menu bar.
 
 ## Persistence
 
