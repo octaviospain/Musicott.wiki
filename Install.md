@@ -57,3 +57,8 @@ gradle jpackage             # build a native installer for the current OS
 ```
 
 Requires JDK 24+ and Gradle 9.4+. The native installer lands under `build/jpackage/`.
+
+## Related pages
+
+- [Architecture](Architecture) — how the app boots and what the startup splash is doing
+- [Import](Import) — first steps after installing: adding music to your library

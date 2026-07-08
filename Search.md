@@ -1,6 +1,8 @@
 # Search
 
-Type into the global **Search** field at the top of the window to filter the All Tracks table and the Artists list in real time. There is no separate search button: filtering starts as soon as you type.
+Type into the global **Search** field at the top of the window to filter the current view in real time. There is no separate search button: filtering starts as soon as you type.
+
+Search acts on the active [navigation mode](Browsing): it narrows the **All Tracks** table and, when a playlist is selected, that playlist's tracks, as well as the **Artists** list. The cover-grid modes (**Albums** and **Genres**) are not text-filtered — switch to All Tracks or Artists to search, then open the grid to browse.
 
 ![Search filter](screenshots/search-filter.png)
 
@@ -39,3 +41,8 @@ Selecting an artist still shows that artist's albums and tracks in the main pane
 Empty the search field by deleting all text, or click the × button if it is visible, to restore the full view.
 
 Switching to another sidebar view, such as Playlists or Artists, also clears the active search filter.
+
+## Related pages
+
+- [Browsing](Browsing) — the navigation modes search applies to
+- [Glossary](Glossary) — what "involved artist" and other metadata terms mean

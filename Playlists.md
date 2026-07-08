@@ -36,4 +36,10 @@ Right-click a playlist → **Delete**. A confirmation dialog appears (deleting a
 
 ## Persistence
 
-Playlists and folder hierarchy are saved automatically to `~/.config/musicott/playlists.json` and restored on next launch.
+Playlists and folder hierarchy are saved automatically to `~/.config/musicott/playlists.json` and restored on next launch. See [Architecture](Architecture) for how Musicott persists library, playlist, and waveform data.
+
+## Related pages
+
+- [Browsing](Browsing) — switching between playlists and the other navigation modes
+- [Import](Import) — bringing iTunes playlists into Musicott
+- [Playback](Playback) — playing and shuffling a selected playlist

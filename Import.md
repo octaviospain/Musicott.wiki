@@ -8,6 +8,8 @@ If you have an `iTunes Library.xml` (or `Music Library.xml`) file from a Mac, Mu
 
 Import progress is reported in the status bar at the bottom of the main window, and a summary dialog appears when the import finishes.
 
+![iTunes import wizard flow](images/itunes-import-wizard.svg)
+
 ### Step 1 — Choose iTunes library
 
 Pick the `iTunes Library.xml` (or `Music Library.xml`) file via the file chooser. Musicott parses the XML in place; if the file is malformed or unreadable, an error dialog explains the problem and the **Next** button stays disabled until a valid file is picked.
@@ -40,3 +42,9 @@ For ad-hoc additions:
 - Drag-and-drop audio files (or folders of audio files) directly onto the Musicott window.
 
 Supported formats: **mp3, m4a, wav** (constrained by JavaFX MediaPlayer).
+
+## Related pages
+
+- [Browsing](Browsing) — where imported tracks appear
+- [Playlists](Playlists) — organizing imported tracks
+- [Logs](Logs) — inspecting warnings if some files are skipped during import

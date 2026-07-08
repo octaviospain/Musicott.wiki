@@ -1,6 +1,6 @@
 # Browsing your library
 
-Musicott offers several ways to navigate your music library. The sidebar's navigation section lets you switch between views; the main panel updates instantly.
+Musicott offers several ways to navigate your music library. The sidebar's navigation section lets you switch between views; the main panel updates instantly. Each of these is a *navigation mode* (see the [Glossary](Glossary)).
 
 ## All Tracks
 
@@ -16,17 +16,25 @@ A scrollable list of artists extracted from your library metadata. Clicking an a
 
 Artist random playback is available from the play-random button inside the artist detail panel.
 
+![Artists view](screenshots/artists-view.png)
+
 ## Albums
 
 A grid of album cover art. Each cell shows the album's cover, title, and track count. Clicking an album cover opens a right overlay drawer that lists the album's tracks; the grid is dimmed behind the drawer. Press **Esc** or click outside the drawer to close it. Double-click a track in the drawer to play it.
+
+![Albums grid](screenshots/albums-grid.png)
 
 ## Genres
 
 A grid of genre cover cells, one per genre found in your library. Because a genre has no single canonical cover, each cell shows a cover drawn from that genre's tracks and cycles to a different cover each time you move the pointer over it.
 
+![Genres grid](screenshots/genres-grid.png)
+
 ### Opening the genre track drawer
 
 Single-click a genre cell to open a right overlay drawer. The drawer header shows the genre name and total track count — for example, `TECHNO · 47 tracks`. Below the header, the drawer lists the genre's tracks grouped by album, using the same album-row layout as the Artists and Albums views.
+
+![Genre track drawer](screenshots/genre-drawer.png)
 
 **Partial albums:** an album appears with only the tracks tagged with that genre. If an album has twelve tracks but only three carry the genre, the drawer shows those three. This is intentional — the drawer reflects the genre bucket exactly, without re-aggregating to the full album.
 
@@ -43,3 +51,9 @@ Single-click a genre cell to open a right overlay drawer. The drawer header show
 The drawer closes automatically if every track in the genre is re-tagged away from it while the drawer is open — the genre cell also disappears from the grid at that point.
 
 Genre-level Play and Shuffle buttons are not available in this release; playback from the genre view works through individual track interaction described above.
+
+## Related pages
+
+- [Search](Search) — filtering the All Tracks table and the Artists list as you type
+- [Playback](Playback) — playing tracks and contextual random playback from any view
+- [Playlists](Playlists) — grouping tracks independently of the browsing modes above

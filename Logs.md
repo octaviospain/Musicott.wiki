@@ -11,6 +11,8 @@ There are two ways to open the log viewer window:
 
 The viewer opens as a modeless window alongside the main window — you can keep both open at the same time and interact with either.
 
+![Application log viewer](screenshots/log-viewer.png)
+
 ## Reading the log
 
 The log viewer shows a scrollable, read-only text area with the most recent log lines captured since the app started. Lines scroll to the bottom automatically as new records arrive while the window is open (live tail).
@@ -40,3 +42,8 @@ Click the **Export** button to save the full current buffer to a `.log` file. A 
 The viewer captures application-level log output from Musicott itself: library loading, import/export operations, playback events, and any errors or warnings the app produces. The buffer holds up to 5 000 lines; older lines are dropped when the cap is reached.
 
 Log records written before you opened the viewer (including startup and any errors that triggered the error dialog) are captured and shown when you first open the window.
+
+## Related pages
+
+- [Import](Import) — the operation that most often produces warnings worth inspecting
+- [Glossary](Glossary) — what the in-memory ring buffer is

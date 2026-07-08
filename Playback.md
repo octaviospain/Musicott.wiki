@@ -42,3 +42,9 @@ Musicott uses JavaFX's MediaPlayer for audio decoding, which supports:
 - **wav** — full support
 
 Other formats (FLAC, OGG, OPUS) are not currently supported.
+
+## Related pages
+
+- [Browsing](Browsing) — the views random playback draws its pool from
+- [Playlists](Playlists) — building the collections you play from
+- [Glossary](Glossary) — waveform, play queue, history, contextual random playback
